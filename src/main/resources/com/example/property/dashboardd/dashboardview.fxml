@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="859.0" prefWidth="881.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.dashboard.dashboardcontroller">
+   <children>
+      <ImageView fitHeight="859.0" fitWidth="930.0" pickOnBounds="true">
+         <image>
+            <Image url="@admdbbg.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="383.0" layoutY="14.0" text="Adminix Panel" textFill="WHITE">
+         <font>
+            <Font name="Bauhaus 93" size="36.0" />
+         </font>
+      </Label>
+      <Button layoutX="172.0" layoutY="200.0" mnemonicParsing="false" onAction="#customerregistration" prefHeight="36.0" prefWidth="157.0" text="User Intake Portal">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="172.0" layoutY="370.0" mnemonicParsing="false" onAction="#dealsmatured" prefHeight="36.0" prefWidth="157.0" text="Estate Embrace" textFill="#161616">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="613.0" layoutY="200.0" mnemonicParsing="false" onAction="#buyersinterest" prefHeight="36.0" prefWidth="157.0" text="Estate Seekers" textFill="#161616">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="401.0" layoutY="200.0" mnemonicParsing="false" onAction="#listproperty" prefHeight="36.0" prefWidth="157.0" text="List Property" textFill="#161616">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="206.0" layoutY="96.0" pickOnBounds="true">
+         <image>
+            <Image url="@crimg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="435.0" layoutY="96.0" pickOnBounds="true">
+         <image>
+            <Image url="@dabdimg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="647.0" layoutY="103.0" pickOnBounds="true">
+         <image>
+            <Image url="@dashbimg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="206.0" layoutY="262.0" pickOnBounds="true">
+         <image>
+            <Image url="@dabdimgg.jpeg" />
+         </image>
+      </ImageView>
+      <Button layoutX="401.0" layoutY="370.0" mnemonicParsing="false" onAction="#dealfinal" prefHeight="36.0" prefWidth="157.0" text="Estate Enclosed">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="613.0" layoutY="370.0" mnemonicParsing="false" onAction="#search" prefHeight="36.0" prefWidth="157.0" text="Locate Estate">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="172.0" layoutY="537.0" mnemonicParsing="false" onAction="#customerrecords" prefHeight="36.0" prefWidth="157.0" text="Customer Records">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="401.0" layoutY="537.0" mnemonicParsing="false" onAction="#paymentrecords" prefHeight="36.0" prefWidth="157.0" text="Payment Records">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="613.0" layoutY="537.0" mnemonicParsing="false" onAction="#propertyrecords" prefHeight="36.0" prefWidth="157.0" text="Property Records">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="172.0" layoutY="707.0" mnemonicParsing="false" onAction="#bsanalysis" prefHeight="36.0" prefWidth="157.0" text="Trdae Insights">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="401.0" layoutY="707.0" mnemonicParsing="false" onAction="#priceanalysis" prefHeight="36.0" prefWidth="157.0" text="Price Analysis">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="613.0" layoutY="707.0" mnemonicParsing="false" onAction="#areaanalysis" prefHeight="36.0" prefWidth="157.0" text="Area Analysis">
+         <font>
+            <Font name="System Bold Italic" size="16.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="206.0" layoutY="430.0" pickOnBounds="true">
+         <image>
+            <Image url="@dbbbimggg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="435.0" layoutY="610.0" pickOnBounds="true">
+         <image>
+            <Image url="@dbimg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="647.0" layoutY="430.0" pickOnBounds="true">
+         <image>
+            <Image url="@dbbimgg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="206.0" layoutY="610.0" pickOnBounds="true">
+         <image>
+            <Image url="@daabbimgg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="435.0" layoutY="430.0" pickOnBounds="true">
+         <image>
+            <Image url="@dbimgggggg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="647.0" layoutY="262.0" pickOnBounds="true">
+         <image>
+            <Image url="@dbimgg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="435.0" layoutY="262.0" pickOnBounds="true">
+         <image>
+            <Image url="@dashboardimg.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="82.0" fitWidth="90.0" layoutX="647.0" layoutY="610.0" pickOnBounds="true">
+         <image>
+            <Image url="@ddbbimg.jpeg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

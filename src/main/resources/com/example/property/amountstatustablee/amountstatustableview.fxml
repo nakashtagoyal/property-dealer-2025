@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.amountstatustable.amountstatustablecontroller">
+   <children>
+      <ImageView fitHeight="567.0" fitWidth="827.0" pickOnBounds="true">
+         <image>
+            <Image url="@astbg.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ffffff00" height="509.0" layoutX="31.0" layoutY="27.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="2.0" width="765.0" />
+      <Label layoutX="291.0" layoutY="63.0" text="Payment Records" textFill="#7411d1">
+         <font>
+            <Font name="Algerian" size="30.0" />
+         </font>
+      </Label>
+      <Button layoutX="479.0" layoutY="127.0" mnemonicParsing="false" onAction="#doshowreccord" prefHeight="39.0" prefWidth="179.0" text="SHOW RECORDS" textFill="#0b40d4">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="450.0" layoutY="447.0" mnemonicParsing="false" onAction="#doclearr" prefHeight="39.0" prefWidth="179.0" text="CLEAR" textFill="#0b40d4">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="215.0" layoutY="447.0" mnemonicParsing="false" onAction="#doexcel" text="EXPORT TO EXCEL" textFill="#0b40d4">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <ComboBox fx:id="statuscombo" layoutX="141.0" layoutY="131.0" prefHeight="36.0" prefWidth="179.0" promptText="Select" />
+      <TableView fx:id="tableview" layoutX="64.0" layoutY="198.0" prefHeight="217.0" prefWidth="700.0" />
+   </children>
+</AnchorPane>

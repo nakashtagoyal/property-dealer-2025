@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="575.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.dealsmatured.dealsmaturedcontroller">
+   <children>
+      <ImageView fitHeight="637.0" fitWidth="926.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@dmbg.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ebebeb00" height="593.0" layoutX="27.0" layoutY="21.0" stroke="WHITE" strokeType="INSIDE" strokeWidth="3.0" width="872.0" />
+      <Label layoutX="245.0" layoutY="67.0" text="Estate Embrace" textFill="#fd4949">
+         <font>
+            <Font name="Gill Sans Ultra Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="123.0" fitWidth="125.0" layoutX="615.0" layoutY="38.0" pickOnBounds="true">
+         <image>
+            <Image url="@dm.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="82.0" layoutY="179.0" text="Seeker's Contact Number" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="479.0" layoutY="457.0" prefHeight="29.0" prefWidth="200.0" text="Avanced Payment" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="102.0" layoutY="364.0" prefHeight="29.0" prefWidth="48.0" text="RID" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="461.0" layoutY="364.0" prefHeight="29.0" prefWidth="146.0" text="Date Of Deal" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="70.0" layoutY="457.0" prefHeight="29.0" prefWidth="159.0" text="Total Amount" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="275.0" layoutY="457.0" prefHeight="29.0" prefWidth="263.0" text="Commission Eng." textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="695.0" layoutY="457.0" prefHeight="29.0" prefWidth="200.0" text="Balanced Amount" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="481.0" layoutY="273.0" text="Name" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="481.0" layoutY="179.0" text="Name" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="75.0" layoutY="273.0" text="Trader's Contact Number" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="252.0" layoutY="364.0" prefHeight="29.0" prefWidth="159.0" text="Registry Date" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="bmobilecombo" layoutX="75.0" layoutY="218.0" onAction="#getbname" prefHeight="36.0" prefWidth="242.0" promptText="Seekers's Contact Number" />
+      <ComboBox fx:id="pidcombo" layoutX="75.0" layoutY="397.0" onAction="#selectrid" prefHeight="36.0" prefWidth="135.0" promptText="RID" />
+      <DatePicker fx:id="rd" layoutX="240.0" layoutY="397.0" prefHeight="36.0" prefWidth="167.0" promptText="Registry Date" />
+      <TextField fx:id="bnametxt" editable="false" layoutX="455.0" layoutY="218.0" prefHeight="36.0" prefWidth="217.0" promptText="Name" />
+      <TextField fx:id="snametxt" editable="false" layoutX="455.0" layoutY="314.0" prefHeight="36.0" prefWidth="217.0" promptText="Name" />
+      <DatePicker fx:id="dod" layoutX="445.0" layoutY="397.0" prefHeight="36.0" prefWidth="167.0" promptText="Date Of Deal" />
+      <TextField fx:id="totaltxt" editable="false" layoutX="70.0" layoutY="496.0" prefHeight="36.0" prefWidth="185.0" promptText="Total Amount" />
+      <TextField fx:id="advancetxt" layoutX="486.0" layoutY="496.0" prefHeight="36.0" prefWidth="185.0" promptText="Avanced Payment" />
+      <TextField fx:id="balancetxt" editable="false" layoutX="695.0" layoutY="496.0" prefHeight="36.0" prefWidth="185.0" promptText="Balanced Payment" />
+      <TextField fx:id="comissiontxt" editable="false" layoutX="278.0" layoutY="496.0" prefHeight="36.0" prefWidth="185.0" promptText="Commission Engrossed" />
+      <Button layoutX="278.0" layoutY="555.0" mnemonicParsing="false" onAction="#dodone" text="DEAL ENCLOSED" textFill="#351b96">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblstatus" layoutX="456.0" layoutY="560.0" prefHeight="27.0" prefWidth="397.0" textFill="#a8efff">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="smobiletxt" editable="false" layoutX="75.0" layoutY="315.0" prefHeight="36.0" prefWidth="242.0" promptText="Trader's Contact Number" />
+      <Button layoutX="116.0" layoutY="556.0" mnemonicParsing="false" onAction="#doclear" prefHeight="36.0" prefWidth="118.0" text="CLEAR" textFill="#351b96">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Button>
+      <Label layoutX="642.0" layoutY="364.0" prefHeight="29.0" prefWidth="226.0" text="Corporation Number" textFill="#00ffc4">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="corporationtxt" editable="false" layoutX="656.0" layoutY="398.0" promptText="Corporation Number" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.propertylisttable.propertylisttablecontroller">
+   <children>
+      <ImageView fitHeight="503.0" fitWidth="799.0" pickOnBounds="true">
+         <image>
+            <Image url="@pltbg.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ff1f1f00" height="451.0" layoutX="29.0" layoutY="28.0" stroke="WHITE" strokeType="INSIDE" strokeWidth="2.0" width="738.0" />
+      <Label layoutX="233.0" layoutY="52.0" text="Property Track Records" textFill="#531d19">
+         <font>
+            <Font name="Algerian" size="30.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="propertytypecombo" layoutX="121.0" layoutY="116.0" prefHeight="36.0" prefWidth="217.0" promptText="Select Property Type" />
+      <Button layoutX="469.0" layoutY="117.0" mnemonicParsing="false" onAction="#doshowrecords" prefHeight="39.0" prefWidth="217.0" text="DISPLAY RECORDS" textFill="#3d28a3">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="140.0" layoutY="410.0" mnemonicParsing="false" onAction="#doexcel" prefHeight="39.0" prefWidth="217.0" text="EXPORT TO EXCEL" textFill="#3d28a3">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="455.0" layoutY="410.0" mnemonicParsing="false" onAction="#doclear" prefHeight="39.0" prefWidth="217.0" text="CLEAR" textFill="#3d28a3">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <TableView fx:id="tableview" layoutX="59.0" layoutY="179.0" prefHeight="210.0" prefWidth="682.0" />
+   </children>
+</AnchorPane>

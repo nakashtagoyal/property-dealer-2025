@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.dealfinal.dealfinalcontroller">
+   <children>
+      <ImageView fitHeight="678.0" fitWidth="740.0" pickOnBounds="true">
+         <image>
+            <Image url="@dfbg.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ffffff00" height="639.0" layoutX="24.0" layoutY="15.0" stroke="WHITE" strokeType="INSIDE" strokeWidth="3.0" width="696.0" />
+      <Label layoutX="252.0" layoutY="85.0" text="Estate Enclosed" textFill="#be1717">
+         <font>
+            <Font name="Eras Bold ITC" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="129.0" fitWidth="149.0" layoutX="521.0" layoutY="39.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@dfff.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="149.0" layoutX="58.0" layoutY="38.0" pickOnBounds="true">
+         <image>
+            <Image url="@dff.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="102.0" layoutY="198.0" prefHeight="29.0" prefWidth="192.0" text="Contact Number" textFill="#3194b5">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="484.0" layoutY="198.0" prefHeight="29.0" prefWidth="74.0" text="Name" textFill="#3194b5">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="buyercontactcombo" layoutX="98.0" layoutY="236.0" onAction="#getbuyername" prefHeight="36.0" prefWidth="199.0" promptText="Contact Number" />
+      <TextField fx:id="buyernametxt" editable="false" layoutX="422.0" layoutY="236.0" promptText="Name" />
+      <TableView fx:id="pendingbalancetable" layoutX="51.0" layoutY="367.0" prefHeight="200.0" prefWidth="644.0" />
+      <Button layoutX="81.0" layoutY="302.0" mnemonicParsing="false" onAction="#doshowpendingbalance" text="SHOW PENDING BALANCE" textFill="#ce2600">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="238.0" layoutY="585.0" mnemonicParsing="false" onAction="#dopaid" prefHeight="39.0" prefWidth="97.0" text="SEALED" textFill="#c05a00">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="460.0" layoutY="585.0" mnemonicParsing="false" onAction="#doclear" prefHeight="39.0" prefWidth="97.0" text="CLEAR" textFill="#c05a00">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblstatus" layoutX="350.0" layoutY="308.0" prefHeight="27.0" prefWidth="344.0" textFill="#655206">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="523.0" prefWidth="711.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.listproperty.listpropertycontroller">
+   <children>
+      <ImageView fitHeight="876.0" fitWidth="1151.0" layoutX="-7.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@LpBgg.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="505.0" layoutY="73.0" text="List Property" textFill="#fff832">
+         <font>
+            <Font name="Britannic Bold" size="36.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="168.0" fitWidth="162.0" layoutX="953.0" layoutY="56.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@lp.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="143.0" fitWidth="147.0" layoutX="343.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@lps.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="143.0" layoutY="175.0" text="Customer Mobile Number" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="555.0" layoutY="175.0" prefHeight="29.0" prefWidth="83.0" text="Name" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="mobilenocombo" layoutX="120.0" layoutY="215.0" onAction="#clickname" prefHeight="36.0" prefWidth="323.0" promptText="Customer Mobile Number" />
+      <TextField fx:id="nametxt" editable="false" layoutX="472.0" layoutY="215.0" prefHeight="36.0" prefWidth="223.0" promptText="Name" />
+      <Label layoutX="114.0" layoutY="525.0" prefHeight="29.0" prefWidth="205.0" text="Address/Location" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="addresstxt" layoutX="315.0" layoutY="522.0" prefHeight="36.0" prefWidth="223.0" promptText="Address/Location" />
+      <Label layoutX="559.0" layoutY="525.0" text="Area" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="820.0" layoutY="525.0" text="City" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="areatxt" editable="true" layoutX="623.0" layoutY="522.0" prefHeight="36.0" prefWidth="181.0" promptText="Area" />
+      <ComboBox fx:id="citytxt" editable="true" layoutX="873.0" layoutY="522.0" prefHeight="36.0" prefWidth="153.0" promptText="City" />
+      <Label layoutX="92.0" layoutY="600.0" text="Corporation Number" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Button layoutX="352.0" layoutY="687.0" mnemonicParsing="false" onAction="#dosave" prefHeight="39.0" prefWidth="95.0" text="SAVE" textFill="#675757">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="490.0" layoutY="687.0" mnemonicParsing="false" onAction="#doupdate" prefHeight="39.0" prefWidth="95.0" text="UPDATE" textFill="#675757">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="619.0" layoutY="687.0" mnemonicParsing="false" onAction="#dodelete" prefHeight="39.0" prefWidth="95.0" text="DELETE" textFill="#675757">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="747.0" layoutY="687.0" mnemonicParsing="false" onAction="#doclear" prefHeight="39.0" prefWidth="95.0" text="CLEAR" textFill="#675757">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="140.0" layoutY="395.0" text="Dimensions" textFill="#f4c7c7">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="502.0" layoutY="600.0" prefHeight="29.0" prefWidth="147.0" text="Size(sq/m^2)" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="sizetxt" layoutX="651.0" layoutY="597.0" prefHeight="36.0" prefWidth="117.0" promptText="Size(sq/m^2)" />
+      <Label layoutX="780.0" layoutY="600.0" prefHeight="29.0" prefWidth="125.0" text="Price (Min)" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#bfd2e466" height="219.0" layoutX="120.0" layoutY="275.0" stroke="BLACK" strokeType="INSIDE" width="911.0" />
+      <TextField fx:id="pricetxt" layoutX="907.0" layoutY="597.0" prefHeight="36.0" prefWidth="117.0" promptText="Price (Min)" />
+      <Label layoutX="166.0" layoutY="294.0" text="Property Type" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="555.0" layoutY="294.0" text="Nature" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="facingcombo" layoutX="802.0" layoutY="337.0" prefHeight="36.0" prefWidth="195.0" promptText="Facing" />
+      <Label layoutX="863.0" layoutY="294.0" text="Facing" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="propertytypecombo" layoutX="145.0" layoutY="337.0" prefHeight="36.0" prefWidth="195.0" promptText="Property Type" />
+      <ComboBox fx:id="naturecombo" layoutX="495.0" layoutY="337.0" prefHeight="36.0" prefWidth="195.0" promptText="Nature" />
+      <Label layoutX="145.0" layoutY="437.0" text="Right" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="356.0" layoutY="437.0" text="Left" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="803.0" layoutY="437.0" text="Back" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="593.0" layoutY="437.0" text="Front" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <TextField fx:id="righttxt" layoutX="217.0" layoutY="434.0" prefHeight="36.0" prefWidth="107.0" promptText="Right" />
+      <TextField fx:id="fronttxt" layoutX="667.0" layoutY="434.0" prefHeight="36.0" prefWidth="107.0" promptText="Front" />
+      <TextField fx:id="lefttxt" layoutX="427.0" layoutY="434.0" prefHeight="36.0" prefWidth="107.0" promptText="Left" />
+      <TextField fx:id="backtxt" layoutX="873.0" layoutY="437.0" prefHeight="36.0" prefWidth="107.0" promptText="Back" />
+      <Button layoutX="900.0" layoutY="213.0" mnemonicParsing="false" onAction="#dosearch" text="SEARCH" textFill="#7b7373">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Label layoutX="775.0" layoutY="175.0" text="RID" textFill="WHITE">
+         <font>
+            <Font name="Arial Black" size="20.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="ridcombo" layoutX="727.0" layoutY="215.0" prefWidth="150.0" promptText="RID" />
+      <ComboBox fx:id="corporationnocombo" layoutX="319.0" layoutY="597.0" prefHeight="36.0" prefWidth="171.0" promptText="Corporation No." />
+   </children>
+</AnchorPane>

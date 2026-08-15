@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Ellipse?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="617.0" prefWidth="819.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.customerreg.customerregcontroller">
+   <children>
+      <ImageView fitHeight="454.0" fitWidth="846.0" layoutY="97.0" opacity="0.71" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@cregbg1.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c7121248" height="99.0" stroke="BLACK" strokeType="INSIDE" width="820.0" />
+      <Label layoutX="234.0" layoutY="30.0" prefHeight="42.0" prefWidth="378.0" text="User Intake Portal" textFill="#cc0404">
+         <font>
+            <Font name="Bodoni MT Black Italic" size="36.0" />
+         </font>
+      </Label>
+      <Button layoutX="474.0" layoutY="152.0" mnemonicParsing="false" onAction="#dosearch" prefHeight="36.0" prefWidth="97.0" text="SEARCH" textFill="#811e96">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ac387c1c" height="154.0" layoutY="549.0" stroke="BLACK" strokeType="INSIDE" width="820.0" />
+      <Ellipse fill="#ff1fde2e" layoutX="118.0" layoutY="626.0" radiusX="87.0" radiusY="45.0" stroke="BLACK" strokeType="INSIDE" />
+      <Ellipse fill="#ff1fde2e" layoutX="323.0" layoutY="626.0" radiusX="87.0" radiusY="45.0" stroke="BLACK" strokeType="INSIDE" />
+      <Ellipse fill="#ff1fde2e" layoutX="523.0" layoutY="626.0" radiusX="87.0" radiusY="45.0" stroke="BLACK" strokeType="INSIDE" />
+      <Ellipse fill="#ff1fde2e" layoutX="707.0" layoutY="626.0" radiusX="87.0" radiusY="45.0" stroke="BLACK" strokeType="INSIDE" />
+      <Button layoutX="75.0" layoutY="606.0" mnemonicParsing="false" onAction="#dosave" prefHeight="39.0" prefWidth="85.0" text="Save" textFill="#e018be">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="664.0" layoutY="606.0" mnemonicParsing="false" onAction="#doclear" prefHeight="39.0" prefWidth="85.0" text="Clear" textFill="#e018be">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="482.0" layoutY="606.0" mnemonicParsing="false" onAction="#dodelete" prefHeight="39.0" prefWidth="85.0" text="Delete" textFill="#e018be">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="280.0" layoutY="606.0" mnemonicParsing="false" onAction="#doupdate" text="Update" textFill="#e018be">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button layoutX="616.0" layoutY="310.0" mnemonicParsing="false" onAction="#douploadpic" prefHeight="39.0" prefWidth="135.0" text="Upload Pic" textFill="#811e96">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#fdfeff00" height="148.0" layoutX="613.0" layoutY="147.0" stroke="BLACK" strokeType="INSIDE" width="143.0" />
+      <ImageView fitHeight="67.0" fitWidth="113.0" layoutX="46.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@creg.jpeg" />
+         </image></ImageView>
+      <ImageView fitHeight="67.0" fitWidth="103.0" layoutX="684.0" layoutY="17.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../dashboardd/crimg.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="60.0" layoutY="154.0" text="Contact Number" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="62.0" layoutY="226.0" prefHeight="35.0" prefWidth="81.0" text="Name" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="295.0" prefHeight="35.0" prefWidth="103.0" text="Address" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="61.0" layoutY="372.0" prefHeight="35.0" prefWidth="113.0" text="Email ID" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="60.0" layoutY="443.0" prefHeight="35.0" prefWidth="143.0" text="Occupation" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="contactnumbertxt" layoutX="260.0" layoutY="154.0" promptText="Contact Number" />
+      <TextField fx:id="nametxt" layoutX="173.0" layoutY="227.0" promptText="Name" />
+      <TextField fx:id="addresstxt" layoutX="174.0" layoutY="295.0" prefHeight="36.0" prefWidth="370.0" promptText="Address" />
+      <TextField fx:id="emailidtxt" layoutX="175.0" layoutY="372.0" prefHeight="36.0" prefWidth="196.0" promptText="Email ID" />
+      <ComboBox fx:id="occupationcombobox" editable="true" layoutX="203.0" layoutY="443.0" prefHeight="36.0" prefWidth="187.0" promptText="Occupation" />
+      <Label layoutX="384.0" layoutY="372.0" prefHeight="35.0" prefWidth="196.0" text="Adhaar Card No." textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="423.0" layoutY="443.0" prefHeight="35.0" prefWidth="143.0" text="Referred By" textFill="#67215a">
+         <font>
+            <Font name="System Bold" size="24.0" />
+         </font>
+      </Label>
+      <TextField fx:id="adhaarnumbertxt" layoutX="580.0" layoutY="372.0" prefHeight="36.0" prefWidth="187.0" promptText="Adhaar Card No." />
+      <TextField fx:id="referredbytxt" layoutX="580.0" layoutY="443.0" prefHeight="36.0" prefWidth="187.0" promptText="Referred By" />
+      <ImageView fx:id="imagepreview" fitHeight="137.0" fitWidth="135.0" layoutX="617.0" layoutY="153.0" pickOnBounds="true" />
+      <ComboBox fx:id="selectcustomer" layoutX="398.0" layoutY="227.0" prefHeight="36.0" prefWidth="181.0" promptText="Select" />
+   </children>
+</AnchorPane>

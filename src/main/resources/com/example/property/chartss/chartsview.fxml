@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="638.0" prefWidth="773.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.property.charts.chartscontroller">
+   <children>
+      <ImageView fitHeight="638.0" fitWidth="773.0" layoutY="1.0" pickOnBounds="true">
+         <image>
+            <Image url="@charttttt.jpeg" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#7620a84d" height="606.0" layoutX="23.0" layoutY="14.0" stroke="#10dbe0" strokeType="INSIDE" strokeWidth="3.0" width="736.0" />
+      <ImageView fitHeight="102.0" fitWidth="127.0" layoutX="78.0" layoutY="25.0" pickOnBounds="true">
+         <image>
+            <Image url="@chartssss.jpeg" />
+         </image>
+      </ImageView>
+      <Label layoutX="294.0" layoutY="49.0" text="Trade Insights" textFill="#a010e3">
+         <font>
+            <Font name="Rockwell Extra Bold" size="30.0" />
+         </font>
+      </Label>
+      <PieChart fx:id="bschart" layoutX="114.0" layoutY="161.0" prefHeight="436.0" prefWidth="569.0" title="Analysis">
+         <effect>
+            <Glow />
+         </effect>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </PieChart>
+   </children>
+</AnchorPane>
